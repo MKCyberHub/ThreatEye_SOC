@@ -1,77 +1,146 @@
-# ThreatEye_SOC
+# 🛡️ ThreatEye SOC
+### Python-Based Security Monitoring & Analysis Prototype
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Tkinter](https://img.shields.io/badge/Tkinter-6F42C1?style=for-the-badge)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![SOC](https://img.shields.io/badge/SOC-Security%20Analysis-007ACC?style=for-the-badge)
-![CSV](https://img.shields.io/badge/CSV-Log%20Analysis-239120?style=for-the-badge)
-![JSON](https://img.shields.io/badge/JSON-Reporting-333333?style=for-the-badge) 
 
-Developed by using Python and Tkinter to explore security monitoring and incident analysis💻🔐
-
-• Local security posture assessment 
-• Firewall status checks
-• TCP listening service analysis 
-• Security log investigation 
-• Severity-based alerts 
-• JSON reports generation
-
-Built with Python | Tkinter  | Linux
-
-## 🔍 Key Features
-
-- **System Security Assessment:** Performs local security posture checks.
-- **Firewall Analysis:** Reviews firewall status and configuration availability.
-- **TCP Service Monitoring:** Identifies listening TCP endpoints.
-- **Security Log Analysis:** Analyzes imported CSV authentication logs.
-- **Alert Classification:** Categorizes findings into High, Medium, Low, and Informational severity levels.
-- **Graphical Dashboard:** Displays security findings and severity distribution.
-- **Incident Investigation:** Provides supporting evidence and recommended remediation actions.
-- **Report Generation:** Exports security findings in JSON format.
-
-## ⚙️ Technologies & Installation
-
-**Technologies Used:**
-- Python 3
-- Tkinter
-- Linux / Windows
-- CSV and JSON
-- Subprocess and system utilities
-
-**Installation:**
-
-Clone the repository:
-
-git clone https://github.com/YOUR-USERNAME/ThreatEye-SOC.git
-
-Navigate to the project directory:
-
-cd ThreatEye-SOC
-
-Install Tkinter on Kali Linux if required:
-
-sudo apt install python3-tk
-
-Run the application:
-
-python3 ThreatEye_SOC.py
-
-The graphical dashboard will launch in a separate window.
-
-## 🚀 How It Works
-
-1. Launch the ThreatEye SOC application.
-2. Select "Scan Local Posture" to perform system configuration checks.
-3. Import security event logs using the CSV analysis feature.
-4. Review detected findings and severity classifications.
-5. Examine supporting evidence and remediation recommendations.
-6. Export investigation results as a structured JSON report.
-
-**Security Note:**
-ThreatEye SOC is an educational security monitoring prototype intended for authorized systems and controlled environments.
-
-It performs lightweight security posture checks and rule-based log analysis. It is not a comprehensive vulnerability scanner, enterprise SIEM, or real-time threat detection platform.
 
 ---
 
-**Developed by Munizah Khan | MkCyberHub**
+## 🔍 Project Overview
+
+ThreatEye SOC is a Python-based security analysis prototype designed to assess local system configurations, analyze authentication logs, and present security findings through an interactive graphical dashboard.
+
+The application supports rule-based alert classification, evidence review, remediation recommendations, and structured JSON report generation.
+
+Developed as a practical cybersecurity project, ThreatEye SOC demonstrates fundamental concepts of Security Operations Center (SOC) workflows, endpoint security assessment, and security event analysis.
+
+---
+
+## 🚀 Key Features
+
+### 🛡️ System Security Assessment
+- Performs local security posture checks.
+- Reviews system security configurations.
+- Identifies potential configuration weaknesses.
+
+### 🔥 Firewall Analysis
+- Checks firewall status.
+- Reports unavailable or unverified firewall configurations.
+- Provides recommendations for further investigation.
+
+### 🌐 TCP Service Monitoring
+- Identifies listening TCP endpoints.
+- Provides visibility into local network services.
+- Highlights potentially exposed remote-access services for review.
+
+### 🚨 Security Log Analysis
+- Analyzes imported CSV authentication logs.
+- Identifies repeated failed login events.
+- Detects account lockout indicators.
+
+### 📊 Security Dashboard
+- Interactive graphical interface.
+- Severity-based findings.
+- Visual alert distribution.
+- Detailed evidence and remediation guidance.
+
+### 🔐 Report Generation
+- Exports security findings in JSON format.
+- Includes system information and investigation results.
+- Supports structured documentation of security observations.
+
+---
+
+## ⚙️ Technologies & Installation
+
+### 💻 Technologies Used
+
+- **Programming Language:** Python 3
+- **GUI Framework:** Tkinter
+- **Operating Systems:** Linux / Windows
+- **Data Processing:** CSV and JSON
+- **System Interaction:** Python Subprocess
+- **Security Concepts:** SOC Monitoring, Log Analysis, Endpoint Security
+
+### 📥 Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/YOUR-USERNAME/ThreatEye-SOC.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd ThreatEye-SOC
+```
+
+**3. Install Tkinter on Kali Linux if required**
+
+```bash
+sudo apt update
+sudo apt install python3-tk
+```
+
+**4. Run ThreatEye SOC**
+
+```bash
+python3 ThreatEye_SOC.py
+```
+
+The graphical security dashboard will launch in a separate window.
+
+---
+
+## 🔬 How It Works
+
+ThreatEye SOC follows a structured security analysis workflow.
+
+**Step 1: Launch the Application**
+
+Start the Python application to access the graphical dashboard.
+
+**Step 2: Perform Security Assessment**
+
+Select `Scan Local Posture` to inspect supported local security configurations.
+
+**Step 3: Analyze Security Logs**
+
+Import a CSV file containing security events for rule-based analysis.
+
+**Step 4: Review Security Findings**
+
+Examine findings classified by severity:
+
+- 🔴 High
+- 🟠 Medium
+- 🟢 Low
+- 🔵 Informational
+
+**Step 5: Investigate Alerts**
+
+Review supporting evidence and recommended remediation actions.
+
+**Step 6: Generate Reports**
+
+Export findings into a structured JSON report for documentation and further analysis.
+
+---
+
+### 🔐 Security & Ethical Usage
+
+ThreatEye SOC is an educational security monitoring prototype intended for authorized systems and controlled environments.
+
+The application performs lightweight security posture checks and rule-based log analysis.
+
+It is not a comprehensive vulnerability scanner, enterprise SIEM, or continuous real-time threat detection platform.
+
+Security findings should be independently verified before drawing conclusions about system vulnerabilities or security incidents.
+
+---
+
+### 💻 Developed By
+
+**Munizah Khan | MkCyberHub**
