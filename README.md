@@ -1,11 +1,11 @@
 # ThreatEye_SOC
-https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
-https://img.shields.io/badge/Tkinter-6F42C1?style=for-the-badge
-https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black
-https://img.shields.io/badge/SOC-Security%20Analysis-007ACC?style=for-the-badge
-https://img.shields.io/badge/CSV-Log%20Analysis-239120?style=for-the-badge
-https://img.shields.io/badge/JSON-Reporting-333333?style=for-the-badge
-ThreatEye_SOC | A Python-Based Security Monitoring Prototype
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Tkinter](https://img.shields.io/badge/Tkinter-6F42C1?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![SOC](https://img.shields.io/badge/SOC-Security%20Analysis-007ACC?style=for-the-badge)
+![CSV](https://img.shields.io/badge/CSV-Log%20Analysis-239120?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-Reporting-333333?style=for-the-badge) 
 
 Developed by using Python and Tkinter to explore security monitoring and incident analysis💻🔐
 
