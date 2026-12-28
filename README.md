@@ -68,7 +68,7 @@ Developed as a practical cybersecurity project, ThreatEye SOC demonstrates funda
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/ThreatEye-SOC.git
+git clone https://github.com/MkCyberHub/ThreatEye-SOC.git
 ```
 
 **2. Navigate to the project directory**
